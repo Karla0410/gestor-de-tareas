@@ -1,0 +1,40 @@
+<div class="sidebar-container">
+  <div class="sidebar-header">
+    <h2>GESTOR DE TAREAS</h2>
+  </div>
+
+  <div class="search-bar">
+    <i class="fas fa-search"></i>
+    <input type="text" placeholder="Search..">
+  </div>
+
+  <nav class="sidebar-nav">
+    <a routerLink="/agregar-tarea" class="nav-item">
+      <i class="fas fa-plus-circle"></i>
+      <span>Agregar nueva tarea</span>
+    </a>
+    <a routerLink="/tareas-completadas" class="nav-item">
+      <i class="fas fa-check-circle"></i>
+      <span>Tareas completadas</span>
+    </a>
+    <a routerLink="/eliminar-tarea" class="nav-item">
+      <i class="fas fa-minus-circle"></i>
+      <span>Eliminar tareas</span>
+    </a>
+    <a routerLink="/ver-todas-tareas" class="nav-item">
+      <i class="fas fa-tasks"></i>
+      <span>Tareas pendientes</span>
+    </a>
+  </nav>
+
+  <div class="sidebar-footer">
+  <a routerLink="/cuenta" class="nav-item"> <i class="fas fa-user"></i>
+    <span>Cuenta</span>
+  </a>
+  <a routerLink="/configuracion" class="nav-item"> <i class="fas fa-cog"></i>
+    <span>Configuración</span>
+  </a>
+  <a routerLink="/ayuda" class="nav-item"> <i class="fas fa-info-circle"></i>
+    <span>Ayuda/términos</span>
+  </a>
+</div>

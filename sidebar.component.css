@@ -1,0 +1,73 @@
+.sidebar-container {
+  background-color: #E6E6FA; /* Un lila más claro */
+  color: #333;
+  padding: 25px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  font-family: sans-serif;
+  box-sizing: border-box; /* Asegura que el padding no afecte el tamaño */
+}
+
+.sidebar-header h2 {
+  font-weight: bold;
+  font-size: 1.5em;
+  margin: 0 0 25px 0;
+  text-align: center;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: #D8BFD8; /* Un lila más oscuro para el buscador */
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin-bottom: 25px;
+}
+
+.search-bar i {
+  color: #666;
+  margin-right: 10px;
+}
+
+.search-bar input {
+  border: none;
+  background: none;
+  outline: none;
+  width: 100%;
+  color: #333;
+  font-weight: 500;
+}
+
+.search-bar input::placeholder {
+  color: #666;
+  font-weight: normal;
+}
+
+.sidebar-nav {
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.sidebar-footer {
+  flex-shrink: 0;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 15px 0;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-item i {
+  width: 30px;
+  text-align: center;
+  margin-right: 15px;
+  color: #666;
+  font-size: 1.4em;
+}
+
+
