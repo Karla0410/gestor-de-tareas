@@ -1,0 +1,31 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+  background-color: #f5f4fa;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+img {
+  max-width: 350px; /* Define un ancho máximo. Cambia este número si la quieres más grande o chica */
+  height: auto;     /* Mantiene la proporción para que no se deforme */
+  margin: 2rem 0;
+}
+
+button {
+  width: 100%;
+  max-width: 300px;
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: white;
+  background-color: #a9c5e8;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
