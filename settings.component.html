@@ -1,0 +1,71 @@
+<div class="container" [class.dark-mode]="isDarkMode">
+  <header class="page-header">
+    <button class="back-button" routerLink="/menu" aria-label="Volver al menú">
+      <img src="/assets/icons/back-arrow.png" alt="Volver">
+    </button>
+    <h1 class="page-title">Configuración</h1>
+    <div class="header-placeholder"></div>
+  </header>
+
+  <div class="settings-section">
+    <h4>General</h4>
+
+    <div class="setting-item">
+      <label class="switch-label">
+        Notificaciones
+        <label class="switch">
+          <input
+            type="checkbox"
+            [(ngModel)]="notificationsEnabled"
+            title="Activar o desactivar notificaciones"
+            aria-label="Activar o desactivar notificaciones">
+          <span class="slider round"></span>
+        </label>
+      </label>
+    </div>
+
+    <div class="setting-item">
+      <label class="switch-label">
+        Modo Oscuro
+        <label class="switch">
+          <input
+            type="checkbox"
+            [(ngModel)]="isDarkMode"
+            (change)="toggleDarkMode()"
+            title="Activar o desactivar modo oscuro"
+            aria-label="Activar o desactivar modo oscuro">
+          <span class="slider round"></span>
+        </label>
+      </label>
+    </div>
+  </div>
+
+  <div class="settings-section">
+    <h4>Privacidad</h4>
+
+    <div class="setting-item">
+      <label class="switch-label">
+        Compartir datos de uso
+        <label class="switch">
+          <input
+            type="checkbox"
+            [(ngModel)]="shareData"
+            title="Permitir o no compartir datos de uso"
+            aria-label="Permitir o no compartir datos de uso">
+          <span class="slider round"></span>
+        </label>
+      </label>
+    </div>
+
+    <div class="setting-item">
+      <span>Bloquear usuario</span>
+      <button class="action-button" aria-label="Administrar usuarios bloqueados">Administrar</button>
+    </div>
+  </div>
+
+  <button class="save-button" (click)="saveSettings()" aria-label="Guardar cambios">
+    Guardar Cambios
+  </button>
+</div>
+
+
