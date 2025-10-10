@@ -1,0 +1,39 @@
+<div class="container">
+  <header class="page-header">
+    <button class="back-button" routerLink="/menu">
+      <img src="/assets/icons/back-arrow.png" alt="Volver">
+    </button>
+    <h1 class="page-title">Agregar Nueva Tarea</h1>
+    <div class="header-placeholder"></div> </header>
+
+  <div class="add-task-action">
+    <button class="main-add-button" (click)="showAddTaskForm = true">
+      <i class="fas fa-plus"></i>
+      <span>Agregar Tarea</span>
+    </button>
+  </div>
+
+  <form *ngIf="showAddTaskForm" class="add-task-form" (ngSubmit)="addNewTask()">
+    <input 
+      type="text" 
+      placeholder="Escribe tu nueva tarea aquí..." 
+      [(ngModel)]="taskTitle" 
+      name="taskTitle" 
+      required>
+    <button type="submit" [disabled]="!taskTitle">Guardar</button>
+    <button type="button" (click)="showAddTaskForm = false">Cancelar</button>
+  </form>
+
+  <div class="recent-tasks">
+    <div class="recent-header">
+      <i class="fas fa-clock"></i>
+      <h3>Agregadas recientemente</h3>
+    </div>
+    <ul class="task-list">
+      <li *ngFor="let task of recentTasks">
+        <div class="task-icon"></div>
+        <span>{{ task.title }}</span>
+      </li>
+    </ul>
+  </div>
+</div>
