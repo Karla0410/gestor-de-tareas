@@ -1,0 +1,21 @@
+/* Reutilizamos estilos de la página de "Ver Todas las Tareas" */
+@import '../view-all-tasks/view-all-tasks.component.css';
+
+.task-icon-completed {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #34c759; /* Verde */
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+}
+
+.empty-message {
+  background-color: transparent;
+  color: #888;
+  justify-content: center;
+  padding: 40px 0;
+}

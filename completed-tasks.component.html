@@ -1,0 +1,22 @@
+<div class="container">
+  <header class="page-header">
+    <button class="back-button" routerLink="/menu">
+      <img src="/assets/icons/back-arrow.png" alt="Volver">
+    </button>
+    <h1 class="page-title">Tareas Completadas</h1>
+    <div class="header-placeholder"></div>
+  </header>
+
+  <ul class="task-list">
+    <li *ngIf="completedTasks.length === 0" class="empty-message">
+      Aún no tienes tareas completadas.
+    </li>
+
+    <li *ngFor="let task of completedTasks">
+      <div class="task-icon-completed">
+        <i class="fas fa-check"></i>
+      </div>
+      <span>{{ task.title }}</span>
+    </li>
+  </ul>
+</div>
