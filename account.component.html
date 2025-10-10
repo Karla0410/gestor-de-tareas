@@ -1,0 +1,45 @@
+<div class="container">
+  <header class="page-header">
+    <button class="back-button" routerLink="/menu">
+      <img src="/assets/icons/back-arrow.png" alt="Volver">
+    </button>
+    <h1 class="page-title">Mi Cuenta</h1>
+    <div class="header-placeholder"></div>
+  </header>
+
+  <div class="profile-section">
+    <div class="profile-picture-wrapper">
+      <img [src]="profilePictureUrl" alt="Foto de perfil" class="profile-picture">
+      <button class="change-photo-button" (click)="changeProfilePicture()" aria-label="Cambiar foto de perfil">
+        <i class="fas fa-camera"></i>
+      </button>
+    </div>
+    
+    <label for="fileUpload" class="visually-hidden">Subir nueva foto de perfil</label>
+    <input type="file" #fileInput id="fileUpload" (change)="onFileSelected($event)" class="hidden-input">
+    
+    <h3>{{ userName }}</h3>
+    <p class="user-email">{{ userEmail }}</p>
+  </div>
+
+  <div class="account-details">
+    <h4>Detalles de la Cuenta</h4>
+    <div class="detail-item">
+      <span>Nombre Completo</span>
+      <p>{{ userName }}</p>
+      <button aria-label="Editar Nombre Completo"><i class="fas fa-edit"></i></button>
+    </div>
+    <div class="detail-item">
+      <span>Correo Electrónico</span>
+      <p>{{ userEmail }}</p>
+      <button aria-label="Editar Correo Electrónico"><i class="fas fa-edit"></i></button>
+    </div>
+    <div class="detail-item">
+      <span>Contraseña</span>
+      <p>********</p>
+      <button aria-label="Cambiar Contraseña"><i class="fas fa-edit"></i></button>
+    </div>
+  </div>
+
+  <button class="logout-button" (click)="logout()">Cerrar Sesión</button>
+</div>

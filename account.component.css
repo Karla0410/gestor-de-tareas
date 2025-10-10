@@ -1,0 +1,136 @@
+.container {
+  font-family: sans-serif;
+  background-color: #f5f4fa;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.back-button { background: none; border: none; cursor: pointer; }
+.back-button img { width: 24px; }
+.page-title { font-weight: bold; font-size: 1.5em; margin: 0; }
+.header-placeholder { width: 24px; }
+
+.profile-section {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.profile-picture-wrapper {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.profile-picture {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #4a47a3;
+}
+
+.change-photo-button {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  background-color: #4a47a3;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hidden-input, .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.profile-section h3 {
+  margin: 10px 0 5px 0;
+  font-size: 1.4em;
+}
+
+.profile-section .user-email {
+  color: #777;
+}
+
+.account-details {
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.account-details h4 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #4a47a3;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.detail-item:last-child {
+  border-bottom: none;
+}
+
+.detail-item span {
+  font-weight: bold;
+  color: #555;
+}
+
+.detail-item p {
+  margin: 0;
+  color: #333;
+}
+
+.detail-item button {
+  background: none;
+  border: none;
+  color: #4a47a3;
+  cursor: pointer;
+  font-size: 1.1em;
+}
+
+.logout-button {
+  width: 100%;
+  padding: 15px;
+  background-color: #ff3b30;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+}
+
