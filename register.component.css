@@ -1,0 +1,67 @@
+/* Importa los estilos de login para reutilizarlos */
+@import '../login/login.component.css';
+
+/* ESTILOS ESPECÍFICOS PARA LA PÁGINA DE REGISTRO */
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px; /* Aumenta el espacio entre campos */
+  position: relative;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.form-group input {
+  margin-bottom: 0;
+}
+
+/* Contenedor para el input y el ojo */
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* Estilos para el botón del ojo */
+.eye-button {
+  position: absolute;
+  right: 15px;
+  top: 50%; /* Lo mueve a la mitad de la altura */
+  transform: translateY(-50%); /* Lo centra perfectamente */
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.eye-button img {
+  width: 24px;
+  height: auto;
+}
+
+/* Estilos para los mensajes de error */
+.error-message {
+  color: #e53935;
+  font-size: 0.8em;
+  margin-top: 5px;
+}
+
+/* Cuando un campo no es válido, el borde se pone rojo */
+input.ng-invalid.ng-touched {
+  border: 1px solid #e53935;
+}
+
+/* Estilo para el botón principal deshabilitado */
+.main-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
