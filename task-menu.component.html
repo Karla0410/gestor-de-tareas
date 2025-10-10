@@ -1,0 +1,51 @@
+<div class="menu-wrapper">
+  <div class="sidebar" [class.show]="isSidebarVisible">
+    <app-sidebar></app-sidebar>
+  </div>
+  
+  <div class="overlay" [class.show]="isSidebarVisible" (click)="toggleSidebar()"></div>
+  
+  <div class="menu-container">
+    <header>
+      <button class="hamburger-menu-button" (click)="toggleSidebar()" aria-label="Abrir menú">
+        <i class="fas fa-bars"></i>
+      </button>
+      <h1 class="header-title">Menú de Tareas</h1>
+      <div class="user-profile">
+        <img src="/assets/images/profile.png" alt="Foto de perfil del usuario" class="profile-picture">
+      </div>
+    </header>
+
+    <div class="illustration">
+      <img src="/assets/images/menu.png" alt="Persona estudiando">
+    </div>
+
+    <div class="menu-grid">
+      <button class="menu-item" routerLink="/agregar-tarea">
+        <div class="icon-wrapper add">
+          <i class="fas fa-plus"></i>
+        </div>
+        <span>Agregar Tarea</span>
+      </button>
+      <button class="menu-item" routerLink="/tareas-completadas">
+        <div class="icon-wrapper completed">
+          <i class="fas fa-check"></i>
+        </div>
+        <span>Tareas Completadas</span>
+      </button>
+      <button class="menu-item" routerLink="/eliminar-tarea">
+        <div class="icon-wrapper delete">
+          <i class="fas fa-trash-alt"></i>
+        </div>
+        <span>Eliminar Tarea</span>
+      </button>
+      <button class="menu-item" routerLink="/ver-todas-tareas">
+        <div class="icon-wrapper view-all">
+          <i class="fas fa-list-alt"></i>
+        </div>
+        <span>Ver Todas las Tareas</span>
+      </button>
+    </div>
+  </div>
+</div>
+
