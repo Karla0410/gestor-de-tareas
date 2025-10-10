@@ -1,0 +1,95 @@
+.container {
+  font-family: sans-serif;
+  background-color: #f5f4fa;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.back-button { background: none; border: none; cursor: pointer; }
+.back-button img { width: 24px; }
+.page-title { font-weight: bold; font-size: 1.5em; margin: 0; }
+.header-placeholder { width: 24px; }
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #e8e8f2;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.task-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.task-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #4a47a3;
+}
+
+.task-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.action-button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+}
+
+.action-button.complete {
+  background-color: #34c759; /* Verde */
+}
+
+.action-button.delete {
+  background-color: #ff3b30; /* Rojo */
+}
+
+/* Estilos para el mensaje de "estado vacío" */
+.empty-state {
+  text-align: center;
+  color: #888;
+  padding: 60px 20px;
+  margin-top: 40px;
+}
+
+.empty-state i {
+  font-size: 48px; /* Ícono grande */
+  margin-bottom: 20px;
+  color: #c0c0c0;
+}
+
+.empty-state h3 {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin: 0 0 10px 0;
+}
